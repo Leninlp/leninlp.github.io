@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.leninlp.leninfit",
+        "sha256_cert_fingerprints": ["B7:25:90:4D:80:53:C4:7B:FD:71:D3:59:18:58:C2:DC:3E:DF:E4:85:42:A5:7C:58:5F:F9:20:68:65:DA:DF:7A"]
+      }
+    }]
